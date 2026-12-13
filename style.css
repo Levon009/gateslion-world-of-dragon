@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; --bg: #0b1020; --panel: #121a30; --text: #f4f6ff; --muted: #b6bfd6; --accent: #a78bfa; --line: #29334f; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: radial-gradient(ellipse at 75% 0%, #24204b 0, var(--bg) 48%); color: var(--text); font: 16px/1.7 system-ui, -apple-system, Segoe UI, sans-serif; }
+a { color: var(--accent); }
+.site-header, footer { max-width: 1080px; margin: auto; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.site-header { border-bottom: 1px solid var(--line); }
+.brand { color: var(--text); font-weight: 800; font-size: 1.2rem; text-decoration: none; letter-spacing: .04em; }
+nav { display: flex; gap: 22px; flex-wrap: wrap; }
+nav a, footer a { color: var(--muted); text-decoration: none; }
+nav a:hover, footer a:hover { color: var(--text); }
+main { max-width: 980px; margin: auto; padding: 30px 24px 80px; }
+.hero { padding: 90px 0 100px; max-width: 720px; }
+.eyebrow { color: var(--accent); font-size: .78rem; font-weight: 800; letter-spacing: .18em; }
+h1 { font-size: clamp(2.8rem, 8vw, 5.5rem); line-height: 1.02; letter-spacing: -.055em; margin: 18px 0 24px; }
+h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.15; letter-spacing: -.03em; margin: 12px 0 18px; }
+.intro { color: var(--muted); font-size: 1.2rem; max-width: 620px; }
+.primary-link { display: inline-block; margin-top: 20px; padding: 12px 20px; border-radius: 999px; background: var(--accent); color: #17112c; text-decoration: none; font-weight: 800; }
+.content-section, .contact-section { border-top: 1px solid var(--line); padding: 55px 0; max-width: 760px; }
+.content-section p, .contact-section p, .policy p, .policy li { color: var(--muted); }
+.features { padding-left: 22px; color: var(--muted); }
+.features li { margin: 7px 0; }
+.small-note, .updated { font-size: .9rem; color: #8f9bb8 !important; }
+.email { font-weight: 700; }
+.policy { max-width: 760px; padding-top: 55px; }
+.policy h1 { font-size: clamp(2.7rem, 7vw, 4.2rem); }
+.policy h2 { margin-top: 34px; font-size: 1.35rem; letter-spacing: 0; }
+footer { border-top: 1px solid var(--line); color: #8f9bb8; font-size: .9rem; }
+@media (max-width: 620px) { .site-header { align-items: flex-start; flex-direction: column; } nav { gap: 14px; } .hero { padding: 60px 0 75px; } }
